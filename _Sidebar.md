@@ -20,6 +20,7 @@
 - [05 · CI](05-CI)
 - [09 · Defeitos encontrados](09-Defeitos-encontrados)
 - [10 · Backlog de melhorias](10-Backlog-de-melhorias)
+- [11 · Mapa da automação](11-Mapa-da-automa%C3%A7%C3%A3o)
 
 ---
 

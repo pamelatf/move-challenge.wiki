@@ -12,8 +12,9 @@ O projeto é pessoal. Nasceu de um desafio real entre amigas, que antes era cont
 | `test/` | Testes de unidade e de widget, em `flutter_test` |
 | `firestore.rules` | Regras de segurança do banco |
 | `firestore-tests/` | Testes das regras no emulador do Firestore, em Mocha |
+| `.maestro/` | Testes de ponta a ponta em Maestro, executados em emulador Android |
 | `docs/testes/` | Documentação de teste no formato da ISO/IEC/IEEE 29119-3 |
-| `scripts/` | Script que cadastra as issues de teste |
+| `scripts/` | Scripts que cadastram as issues de teste e geram o mapa da automação |
 
 ## Índice
 
@@ -29,6 +30,7 @@ O projeto é pessoal. Nasceu de um desafio real entre amigas, que antes era cont
 | [08 · Sessões exploratórias](08-Sess%C3%B5es-explorat%C3%B3rias) | Os charters das sessões de teste exploratório |
 | [09 · Defeitos encontrados](09-Defeitos-encontrados) | Os defeitos abertos durante a execução |
 | [10 · Backlog de melhorias](10-Backlog-de-melhorias) | As melhorias sugeridas a partir dos testes |
+| [11 · Mapa da automação](11-Mapa-da-automa%C3%A7%C3%A3o) | Cada teste automatizado, com identificador, tipo e regra coberta |
 
 ## Como as páginas se conectam
 
@@ -36,13 +38,13 @@ As páginas **01, 02 e 03** descrevem o alvo: o que é o app e como ele deveria 
 
 A página **06** transforma o alvo em estratégia. Por ser um app de uso diário, com pontuação e ranking, a estratégia combina dois tipos de teste: casos roteirizados (página **07**) para o que precisa ser repetido igual a cada versão, e sessões exploratórias (página **08**) para investigar o que não cabe em roteiro, como relógio, conexão instável e uso simultâneo.
 
-As páginas **04 e 05** mostram o que a automação já cobre e como ela roda sozinha a cada push. As páginas **09 e 10** registram o que a execução encontrou.
+As páginas **04, 05 e 11** mostram o que a automação já cobre, como ela roda sozinha a cada push e qual regra cada teste exercita. A 11 é gerada por script a partir dos próprios arquivos de teste. As páginas **09 e 10** registram o que a execução encontrou.
 
 ```
 01 · o app        ─┐
 02 · telas e dados ├─→  06 · plano  ─→  07 · casos     ─┐
 03 · as regras    ─┘                    08 · sessões   ─┴─→  09 · defeitos e 10 · melhorias
-                                        04 · suíte  ─→  05 · CI
+                                        04 · suíte  ─→  05 · CI  ─→  11 · mapa
 ```
 
 ## Onde o andamento é acompanhado
